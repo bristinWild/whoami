@@ -13,6 +13,20 @@ export type Article = {
 export const articles: Article[] = [
 
     {
+        slug: "tar-guide",
+        cmd: "tar-guide",
+        title: "The TAR Guide: Try, Analyze, Retry",
+        summary:
+            "A simple loop for making each short video better than the last: find the second people leave, fix that part, and post again.",
+        date: "2026-12-27",
+        readingTime: "10 min read",
+        cover: {
+            src: "/articles/tar-guide.png",
+            alt: "A city skyline at night whose buildings get shorter from left to right, like a chart of people leaving a video",
+        },
+        tags: ["video", "reels", "shorts", "preperfect"],
+    },
+    {
         slug: "what-you-see-isnt-what-you-sign",
         cmd: "safe-signing",
         title: "What You See Isn't What You Sign",
