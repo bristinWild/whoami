@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { articles, formatDate } from "@/lib/articles";
+import { articles, articleSections, formatDate } from "@/lib/articles";
 import { Entry, ManPage, Section } from "@/components/man";
 
 export const metadata: Metadata = { title: "Articles" };
@@ -17,11 +17,15 @@ export default function ArticlesPage() {
                 </p>
             </Section>
 
-            <Section name="ARTICLES" tight>
-                {articles.map((a) => (
-                    <Entry key={a.slug} href={`/articles/${a.slug}`} cmd={a.cmd} desc={a.title} meta={formatDate(a.date)} />
-                ))}
-            </Section>
+            {articleSections.map((s) => (
+                <Section key={s.id} name={s.name} tight>
+                    {articles
+                        .filter((a) => a.section === s.id)
+                        .map((a) => (
+                            <Entry key={a.slug} href={`/articles/${a.slug}`} cmd={a.cmd} desc={a.title} meta={formatDate(a.date)} />
+                        ))}
+                </Section>
+            ))}
         </ManPage>
     );
 }

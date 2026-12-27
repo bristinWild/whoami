@@ -1,6 +1,14 @@
+/** Sections on the articles page, in order. Rename one by changing its `name`. */
+export const articleSections = [
+    { id: "tech", name: "TECH" },
+    { id: "content", name: "CONTENT CREATION" },
+] as const;
+
 export type Article = {
     slug: string;
     cmd: string;
+    /** Which section of the articles page it's listed in. */
+    section: (typeof articleSections)[number]["id"];
     title: string;
     summary: string;
     /** ISO date, e.g. "2026-11-18". */
@@ -15,6 +23,7 @@ export const articles: Article[] = [
     {
         slug: "tar-guide",
         cmd: "tar-guide",
+        section: "content",
         title: "The TAR Guide: Try, Analyze, Retry",
         summary:
             "A simple loop for making each short video better than the last: find the second people leave, fix that part, and post again.",
@@ -29,6 +38,7 @@ export const articles: Article[] = [
     {
         slug: "what-you-see-isnt-what-you-sign",
         cmd: "safe-signing",
+        section: "tech",
         title: "What You See Isn't What You Sign",
         summary:
             "Why the biggest crypto thefts broke the screen, not the code, and what it takes to make signing safe.",
@@ -43,6 +53,7 @@ export const articles: Article[] = [
     {
         slug: "your-wallet-has-already-told-someone",
         cmd: "rpc-privacy",
+        section: "tech",
         title: "Your Wallet Has Already Told Someone",
         summary:
             "How hosted RPC providers see your balances, link your wallets and watch your trades, and what's being done about it.",
