@@ -469,6 +469,19 @@ body {
   color: var(--text);
 }
 
+.article h3 {
+  margin: 8px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.article blockquote {
+  margin: 0;
+  padding: 4px 0 4px 1.25rem;
+  border-left: 2px solid var(--accent);
+}
+
 .article strong {
   font-weight: 600;
   color: var(--text);
