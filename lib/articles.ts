@@ -21,6 +21,21 @@ export type Article = {
 export const articles: Article[] = [
 
     {
+        slug: "writing-logos-backends-in-blood",
+        cmd: "blood-sdk",
+        section: "tech",
+        title: "Writing Logos Backends in Blood",
+        summary:
+            "How I built an SDK for writing Logos app backends in Blood: 12 C functions, a code generator, and the problems with memory, locks and crashes.",
+        date: "2027-01-02",
+        readingTime: "7 min read",
+        cover: {
+            src: "/articles/writing-logos-backends-in-blood.png",
+            alt: "Two night skylines joined by a bridge with twelve lit cables, under a dark red moon",
+        },
+        tags: ["logos", "blood", "sdk", "ffi"],
+    },
+    {
         slug: "tar-guide",
         cmd: "tar-guide",
         section: "content",
