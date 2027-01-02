@@ -22,7 +22,7 @@ export const articles: Article[] = [
 
     {
         slug: "writing-logos-backends-in-blood",
-        cmd: "blood-sdk",
+        cmd: "logos-blood-sdk",
         section: "tech",
         title: "Writing Logos Backends in Blood",
         summary:
